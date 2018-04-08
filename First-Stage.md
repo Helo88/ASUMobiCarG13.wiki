@@ -7,3 +7,5 @@
 * The minimum requirements of obstacle avoidance is stop to avoid collision.
 
 Check this link : https://github.com/Helo88/ASUMobiCarG13/tree/master/Project%20First%20Stage
+
+Video link for 1st stage : https://www.youtube.com/watch?v=oJBEtuD7Ues&app=desktop
